@@ -1,0 +1,4 @@
+import numpy as np
+arr = np.array([1.2,2.4,3.5])
+print(arr.astype(int))
+print(arr.dtype)

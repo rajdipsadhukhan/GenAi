@@ -1,0 +1,10 @@
+import cv2
+print("Image Resizing and Shaping")
+image = cv2.imread("python.jpg")
+print("Original Image Shape:", image.shape)
+resized_image = cv2.resize(image, (300, 300))
+print("Resized Image Shape:", resized_image.shape)
+cv2.imshow("Original Image", image)
+cv2.imshow("Resized Image", resized_image)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
